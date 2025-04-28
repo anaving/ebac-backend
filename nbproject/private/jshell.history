@@ -1,0 +1,3 @@
+VAR#>git init
+VAR#>git add .\
+	git commit -m "projeto 01"
