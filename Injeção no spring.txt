@@ -1,0 +1,5 @@
+Injeção de dependncia:
+Forma objetiva, é não precisar criar o objeto a ser usado dentro da classe, alguém de fora entra o objeto.
+Alguém coloca essa informação "algo" pra você.
+
+No Spring ele cria o objeto e os liga automaticamente, é usado o @Component ou @Service, e o app roda o resto.
