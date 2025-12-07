@@ -1,0 +1,16 @@
+as expressões lambda são um jeito mais curto e moderno de escrever código em Java,basicamente resumido(jeito preguiçoso/facilitado).
+Normalmente, quando queremos criar um comportamento, precisamos criar uma classe, implementar um método e depois usar esse método. Isso deixa o código grande e mais complicado.
+Com a chegada das lambdas, ficou possível escrever tudo isso em uma linha, de forma muito mais simples, como dito inicialmente.
+Uma expressão lambda é como dizer ao Java: “toma aqui uma função rápida, sem precisar criar toda uma classe só pra isso”.
+A sintaxe dela é bem direta (parametros) -> {ação que deve ser feita}. como  visto em aula.
+Em comparação, o jeito antigo usava classes anônimas, que eram longas e cheias de código repetido.
+Já a lambda vai direto ao assunto.
+Outro ponto é que lambdas funcionam apenas com interfaces funcionais, que tem só um método principal.
+Isso facilita muito em situações como ordenar listas, filtrar dados ou executar ações simples.
+Para o programador, o código fica mais limpo, fácil de entender e mais rápido de escrever.
+Então, enquanto o Java tradicional exige várias linhas e estrutura completa, a lambda permite resolver a mesma coisa de maneira bem mais curta.
+É como trocar um “textão” por um "textinho".
+além disso, elas não substituem tudo: ainda usamos o jeito tradicional quando a lógica é mais complexa.
+Mas para tarefas pequenas, as lambdas são muito úteis.
+No fim, a ideia é deixar o código mais leve e menos cansativo.
+Em resumo, lambdas são só um atalho inteligente para funções rápidas.
